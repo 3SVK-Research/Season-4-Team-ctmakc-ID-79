@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env / secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+node_modules/
+
+# Data
+*.sqlite
+*.db
+pgdata/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# internal workflow/orchestration scripts
+.build/
+.wrangler/
+
+# generated outputs and local freezes
+requirements*.frozen-*.txt
+docs/hack-apertus/video/out/
+track_2b/out/
+.venv-desktop/
+eval/desktop/out/
+dist-desktop/
+site-desktop/downloads/

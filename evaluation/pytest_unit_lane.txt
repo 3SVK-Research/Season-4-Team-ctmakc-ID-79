@@ -1,0 +1,14 @@
+............................................s.....................sss... [ 19%]
+........................................................................ [ 39%]
+........................................................................ [ 59%]
+........................................................................ [ 79%]
+...............ss....................................................... [ 99%]
+...                                                                      [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_audit.py:285: set RUN_INTEGRATION=1 (needs live Postgres) to run
+SKIPPED [1] tests/test_auth.py:257: set RUN_INTEGRATION=1 (needs live Postgres) to run
+SKIPPED [1] tests/test_db_session.py:16: set RUN_INTEGRATION=1 (needs live Postgres) to run
+SKIPPED [1] tests/test_db_session.py:42: set RUN_INTEGRATION=1 (needs live Postgres) to run
+SKIPPED [1] tests/test_security_fixes.py:231: set RUN_INTEGRATION=1 (needs live Postgres) to run
+SKIPPED [1] tests/test_security_fixes.py:246: set RUN_INTEGRATION=1 (needs live Postgres) to run
+357 passed, 6 skipped in 13.01s

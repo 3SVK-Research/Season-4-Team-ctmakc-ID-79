@@ -1,0 +1,13 @@
+flowchart LR
+    C[Client: OpenAI SDK, IDE, chat UI] -->|/v1/chat/completions, /v1/responses| A[Auth + body limit]
+    A --> X[Extract texts + NFKC normalize]
+    X --> D1[Regex packs + checksum validators]
+    X --> D2[Presidio NER, optional]
+    X --> D3[LLM-NER, optional]
+    D1 & D2 & D3 --> M[Merge spans]
+    M --> P[Policy: filter, hard-block, provider allow-list]
+    P --> V[Vault: typed placeholders, AES-256-GCM, one session per request]
+    V -->|sanitized payload| L[(Cloud LLM or local Ollama)]
+    L -->|answer or SSE stream| R[Re-inflate, stream-safe]
+    R --> C
+    R --> AU[(Audit: entity counts, HMAC chain, append-only)]

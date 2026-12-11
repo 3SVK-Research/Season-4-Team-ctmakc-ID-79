@@ -1,0 +1,10 @@
+RedactGate detection scorecard (regex-only, fidelity disabled)
+packs: GENERIC, CA, US, EU, UA, IRCC
+----------------------------------------------------------
+set           n      recall     precision    fidelity
+----------------------------------------------------------
+ca            9      73.33%        91.67%         n/a
+eu            9      48.28%        70.00%         n/a
+us            9      86.67%        92.86%         n/a
+----------------------------------------------------------
+mean                 69.43%        84.84%         n/a
